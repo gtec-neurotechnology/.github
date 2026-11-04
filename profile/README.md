@@ -34,8 +34,6 @@ the current intended use.
 - [g.Pype](https://github.com/gtec-neurotechnology/gpype): Python SDK for
   real-time BCI and EEG pipelines. `pip install gpype` ·
   [manual](https://gpype.gtec.at)
-- [ioiocore](https://github.com/gtec-neurotechnology/ioiocore): the real-time
-  node framework under g.Pype
 - [Unicorn on GitHub](https://github.com/unicorn-bi): APIs, recorder, Unity
   plugin
 - [Open EEG datasets](https://github.com/unicorn-bi/Unicorn-BCI-Core-8-EEG-Datasets)
