@@ -34,10 +34,25 @@ the current intended use.
 - [g.Pype](https://github.com/gtec-neurotechnology/gpype): Python SDK for
   real-time BCI and EEG pipelines. `pip install gpype` ·
   [manual](https://gpype.gtec.at)
-- [Unicorn on GitHub](https://github.com/unicorn-bi): APIs, recorder, Unity
-  plugin
-- [Open EEG datasets](https://github.com/unicorn-bi/Unicorn-BCI-Core-8-EEG-Datasets)
-  recorded with the Unicorn BCI Core-8
+- Unicorn BCI Core-8 and Core-4:
+  [Core-8 manual](https://github.com/gtec-neurotechnology/unicorn-bci-core-8) ·
+  [Core-4 Headband manual](https://github.com/gtec-neurotechnology/unicorn-bci-core-4-headband) ·
+  [Recorder](https://github.com/gtec-neurotechnology/unicorn-bci-core-recorder)
+  with LSL and UDP streaming ·
+  [Unity band-power plugin](https://github.com/gtec-neurotechnology/unicorn-bci-core-unity-bandpower-interface)
+- Unicorn Hybrid Black:
+  [manual and Unicorn Suite download](https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black-user-manual) ·
+  [C, .NET, Python and Simulink APIs](https://github.com/gtec-neurotechnology/unicorn-hybrid-black-windows-apis) ·
+  [LSL and UDP](https://github.com/gtec-neurotechnology/unicorn-network-interfaces-hybrid-black) ·
+  [Unity interface](https://github.com/gtec-neurotechnology/unicorn-hybrid-black-unity-interface) ·
+  [video tutorials](https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black)
+- [All Unicorn repositories](https://github.com/orgs/gtec-neurotechnology/repositories?q=unicorn),
+  with games and the tDCS Core-2 manual
+- Open EEG data:
+  [Unicorn BCI Core-8 recordings](https://github.com/gtec-neurotechnology/data-unicorn-bci-core-8-examples)
+  (resting state, auditory, visual and motor paradigms) ·
+  [g.Pangolin finger decoding](https://github.com/gtec-neurotechnology/data-gpangolin-finger-decoding)
+  (256-channel uHD EEG, 5 subjects)
 - Apps: [Altitude Assessment](https://github.com/gtec-neurotechnology/altitude-assessment) ·
   [MountainSick](https://github.com/gtec-neurotechnology/mountainsick)
 
